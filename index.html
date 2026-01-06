@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="prefetch" href="https://yoursite.com/vsl-page">
+    <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KY2LPBN4Q7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-KY2LPBN4Q7');
+</script>
+    <title>Health News Update</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            align-items: center;
+            padding: 15px;
+        }
+
+        .container {
+            background: #fff;
+            max-width: 500px;
+            width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            padding: 30px 20px;
+            text-align: center;
+            margin-top: 20px;
+            border-top: 5px solid #0288D1;
+        }
+
+        .date-badge {
+            font-size: 13px;
+            color: #555;
+            margin-bottom: 15px;
+            display: block;
+            text-transform: uppercase;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        h1 {
+            font-size: 26px;
+            line-height: 1.25;
+            color: #1a202c;
+            margin-bottom: 20px;
+            font-weight: 800;
+        }
+
+        /* Área da Imagem (Fake Player) */
+        .video-placeholder {
+            position: relative;
+            width: 100%;
+            height: 280px; /* Ajustei levemente a altura */
+            background-color: #000;
+            
+            /* SUA IMAGEM AQUI */
+            background-image: url('/p-ydb101/img/v01.png');
+            
+            background-size: cover;
+            background-position: center;
+            border-radius: 6px;
+            margin-bottom: 25px;
+            cursor: pointer;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.2s, filter 0.2s;
+        }
+
+        /* Efeito ao passar o mouse na imagem */
+        .video-placeholder:hover {
+            transform: scale(1.02); /* Cresce um pouquinho */
+            filter: brightness(1.1); /* Fica mais brilhante */
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+            color: #4a5568;
+            margin-bottom: 25px;
+            text-align: left;
+        }
+
+        .cta-button {
+            display: block;
+            width: 100%;
+            background-color: #0077c2;
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 20px;
+            border-radius: 6px;
+            box-shadow: 0 4px 6px rgba(0, 119, 194, 0.25);
+            transition: transform 0.2s;
+            animation: pulse 2s infinite;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            background-color: #0069aa;
+        }
+        
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(0, 119, 194, 0.4); }
+            70% { box-shadow: 0 0 0 10px rgba(0, 119, 194, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 119, 194, 0); }
+        }
+
+        .footer-links {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e8f0;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .footer-links a {
+            font-size: 11px;
+            color: #718096;
+            text-decoration: none;
+        }
+        
+        .disclaimer {
+            font-size: 10px;
+            color: #a0aec0;
+            margin-top: 15px;
+            text-align: justify;
+            line-height: 1.4;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <span class="date-badge">📅 Updated: <span id="current-date"></span></span>
+
+        <h1>New "30-Second Ritual" to <span style="color:#0077c2">Balance Blood Sugar</span> Goes Viral</h1>
+
+        <a href="/ydb101/" style="display:block">
+            <div class="video-placeholder"></div>
+        </a>
+
+        <p>
+            A short presentation released today reveals a simple, natural method that is helping thousands of people support healthy glucose levels without restrictive diets.
+        </p>
+        <p>
+            Tap the button below to watch the video before it's taken down.
+        </p>
+
+        <a href="/ydb101/" class="cta-button">
+            Watch Video Now ➤
+        </a>
+        
+        <div class="footer-links">
+            <a href="/privacy-policy.html" target="_blank">Privacy Policy</a>
+            <a href="/terms-conditions.html" target="_blank">Terms & Conditions</a>
+            <a href="/contact-us.html" target="_blank">Contact Us</a>
+        </div>
+        
+        <div class="disclaimer">
+            This site is not a part of the Google website or Google Inc. Additionally, This site is NOT endorsed by Google in any way. 
+            <br><br>
+            <strong>FDA Compliance:</strong> The information on this website has not been evaluated by the Food & Drug Administration or any other medical body. We do not aim to diagnose, treat, cure or prevent any illness or disease. Information is shared for educational purposes only. You must consult your doctor before acting on any content on this website, especially if you are pregnant, nursing, taking medication, or have a medical condition.
+        </div>
+    </div>
+
+
+
+</body>
+</html>
